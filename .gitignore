@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Обучение: промежуточные файлы
+*.log
+*.tmp
+.write_probe
+checkpoints/
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Локальные копии модели, если кому-то не нужен большой файл в репозитории
+# (раскомментируйте, если решите хранить веса отдельно, например в Releases)
+# model.pt
+# tokenizer.json
